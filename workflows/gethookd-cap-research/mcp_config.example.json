@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gethookd": {
+      "serverUrl": "https://app.gethookd.ai/api/mcp/v1",
+      "url": "https://app.gethookd.ai/api/mcp/v1",
+      "headers": {
+        "Authorization": "Bearer YOUR_GETHOOKD_API_KEY_HERE"
+      }
+    }
+  }
+}

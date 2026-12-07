@@ -1,6 +1,6 @@
 # ERP Manage Ecom — AI Automation, Skills & Production SOPs
 
-Centralized repository for E-Commerce ERP workflows, Antigravity AI Skills, TobyFlow/Google Flow batch pipelines, supplier catalogs, and conversion/eye-tracking tools.
+Centralized repository for E-Commerce ERP workflows, Antigravity AI Skills, GetHookd Meta Ad-Intelligence workflows, TobyFlow/Google Flow batch pipelines, supplier catalogs, and conversion/eye-tracking tools.
 
 ---
 
@@ -14,18 +14,26 @@ ERP-Manage-Ecom/
 │       │   ├── SKILL.md
 │       │   └── references/
 │       │       └── infinitee-blanks.md   # 39 INFINI.Tee Cap Blank Variants & CDN Links
-│       └── etsy-eye-tracking/            # Computational Visual Saliency & 180px Mobile Audit Skill
-│           ├── SKILL.md
-│           └── scripts/
-│               └── eye_track_audit.ps1
+│       ├── etsy-eye-tracking/            # Computational Visual Saliency & 180px Mobile Audit Skill
+│       │   ├── SKILL.md
+│       │   └── scripts/
+│       │       └── eye_track_audit.ps1
+│       └── gethookd/                     # GetHookd MCP Ad-Intelligence & Cap-Idea Mining Skill
+│           └── SKILL.md
 ├── workflows/
-│   └── etsy-cap-embroidery/
-│       ├── tobyflow_quick_copy_v2.3.md   # 1-Line Single-Click Prompts for TobyFlow Nodes 1–4
-│       ├── infinitee_cap_catalog.md      # Full Blank Specs & Matching Guide
-│       ├── eye_tracking_audit_report.md  # Saliency & Mobile Thumbnail CRO Report
-│       └── assets/
-│           ├── eye_tracking_heatmap_grid.png
-│           └── etsy_mobile_180px_grid.png
+│   ├── etsy-cap-embroidery/
+│   │   ├── SESSION_SUMMARY.md
+│   │   ├── tobyflow_quick_copy_v2.3.md   # 1-Line Single-Click Prompts for TobyFlow Nodes 1–4
+│   │   ├── infinitee_cap_catalog.md      # Full Blank Specs & Matching Guide
+│   │   ├── eye_tracking_audit_report.md  # Saliency & Mobile Thumbnail CRO Report
+│   │   └── assets/
+│   │       ├── eye_tracking_heatmap_grid.png
+│   │       └── etsy_mobile_180px_grid.png
+│   └── gethookd-cap-research/
+│       ├── SETUP_ON_NEW_MACHINE.md       # Quick safe MCP setup guide on any new machine
+│       ├── mcp_config.example.json       # Redacted MCP config template (API key excluded)
+│       └── cap_embroidery_brand_research.md # Curated FB Ad Brands & Winning Cap-Adaptable Ideas
+├── .gitignore                            # Protects local mcp_config.json & API keys from Git
 └── README.md
 ```
 
@@ -37,6 +45,7 @@ When opening this repository as a Project/Workspace in **Google Antigravity**, a
 
 - `/etsy-cap-embroidery` — Load the v2.3 4-Node TobyFlow Cap Embroidery Pipeline, Infinitee 39-blank inventory, and Wilcom Factory Tech Pack generator.
 - `/etsy-eye-tracking` — Run neuro-visual Itti-Koch First-3s Gaze Fixation Heatmaps & 180px Etsy Mobile Search Grid audits on any output folder.
+- `/gethookd` — Connect to GetHookd Meta Ad-Intelligence MCP with credit-safe guardrails and mine cap-adaptable embroidery motifs (see [`SETUP_ON_NEW_MACHINE.md`](./workflows/gethookd-cap-research/SETUP_ON_NEW_MACHINE.md)).
 
 ---
 
