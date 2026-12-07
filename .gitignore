@@ -6,3 +6,6 @@ mcp_config.json
 .env.*
 .DS_Store
 Thumbs.db
+
+# Large scraped reference images (distributed via ZIP / Release, not Git)
+workflows/gethookd-cap-research/scraped_embroidery_refs/
