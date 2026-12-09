@@ -10,7 +10,7 @@ Centralized repository for E-Commerce ERP workflows, Antigravity AI Skills, GetH
 ERP-Manage-Ecom/
 ├── .agents/
 │   └── skills/
-│       ├── etsy-cap-embroidery/          # v2.3 Cap Embroidery & TobyFlow Master Skill
+│       ├── etsy-cap-embroidery/          # v2.4 Cap Embroidery & TobyFlow Master Skill (8K-12K, >=1.8mm)
 │       │   ├── SKILL.md
 │       │   └── references/
 │       │       └── infinitee-blanks.md   # 39 INFINI.Tee Cap Blank Variants & CDN Links
@@ -23,7 +23,7 @@ ERP-Manage-Ecom/
 ├── workflows/
 │   ├── etsy-cap-embroidery/
 │   │   ├── SESSION_SUMMARY.md
-│   │   ├── tobyflow_quick_copy_v2.3.md   # 1-Line Single-Click Prompts for TobyFlow Nodes 1–4
+│   │   ├── tobyflow_quick_copy_v2.3.md   # 1-Line Single-Click Prompts (v2.4 Factory-Safe Nodes 1–4 + Rescue)
 │   │   ├── infinitee_cap_catalog.md      # Full Blank Specs & Matching Guide
 │   │   ├── eye_tracking_audit_report.md  # Saliency & Mobile Thumbnail CRO Report
 │   │   └── assets/
@@ -43,7 +43,7 @@ ERP-Manage-Ecom/
 
 When opening this repository as a Project/Workspace in **Google Antigravity**, all skills inside `.agents/skills/` are **automatically discovered and activated**:
 
-- `/etsy-cap-embroidery` — Load the v2.3 4-Node TobyFlow Cap Embroidery Pipeline, Infinitee 39-blank inventory, and Wilcom Factory Tech Pack generator.
+- `/etsy-cap-embroidery` — Load the v2.4 4-Node TobyFlow Cap Embroidery Pipeline (`8K–12K` stitches, `4–6` spot colors, `>=1.8mm` factory-safe thickness + Rescue Simplifier), Infinitee 39-blank inventory, and Wilcom Factory Tech Pack generator.
 - `/etsy-eye-tracking` — Run neuro-visual Itti-Koch First-3s Gaze Fixation Heatmaps & 180px Etsy Mobile Search Grid audits on any output folder.
 - `/gethookd` — Connect to GetHookd Meta Ad-Intelligence MCP with credit-safe guardrails and mine cap-adaptable embroidery motifs (see [`SETUP_ON_NEW_MACHINE.md`](./workflows/gethookd-cap-research/SETUP_ON_NEW_MACHINE.md)).
 
