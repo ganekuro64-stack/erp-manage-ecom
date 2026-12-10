@@ -8,12 +8,12 @@
 
 ## 1. Key Architecture Decisions
 
-1. **4-Node Automated TobyFlow Chain (`Nano Banana Pro`, `1:1`, `No Watermark: ON` — Upgraded to `v2.4 Cap-Stitch Feasibility Edition`):**
-   - **Node 1 (Ref Photo ➔ 2D Vector v2.4):** IP-safe "same-vibe" sibling redesign, aggressive 60% detail pruning from hoodie graphics to a `8,000–12,000` stitch cap budget, `4–6` solid spot colors max, chunky `>= 1.8–2.0 mm` (`3%–4%` height) strokes and gaps (zero hatching/filigree/micro-faces), mandatory unboxing (open negative space), anti-blob bold contrast, zero text/pseudo-script, `4:3`–`3:2` horizontal cap framing, off-center face safety.
-   - **Node 2 (2D Vector ➔ 3D Embroidery Cutout v2.4):** Strict 1:1 structure & `4–6` color lock calibrated to `5.0 cm` cap hoop `40wt` thread physics (`>= 1.8–2.0 mm` satin columns + clean low-density `8K–12K` directional tatami fills) on solid `#FFFFFF` white.
-   - **Node 3 (3D Embroidery ➔ Top-1 Infinitee Hero Cap v2.4):** Balanced Mood-First routing across INFINI.Tee's 39 physical blanks (`Wash Cap`, `Regular Dark Cap`, `Two-Tone 5-Panel Seamless Cream Cap`), `72%–75%` frame fill on a low-glare **matte bead-blasted satin aluminum pedestal** (eliminating the ~38% stool specular glare distraction detected via eye-tracking), `~5.0 cm` tall / max `~9.5 cm` wide with `1.4 cm` visor clearance and bold factory-stitchable `>= 1.8 mm` `40wt` relief.
-   - **Node 4 (Hero Cap ➔ 35° Macro Stitch Proof v2.4):** Etsy Slot #2 close-up proof locking bold `4–6` colors and `>= 1.8 mm` stitch relief with zero props and zero human models.
-   - **Rescue Simplifier Prompt (v2.4):** 1-line prompt to simplify existing/complex listings by 60% (`4–6` colors, `>= 1.8 mm` columns, `8K–12K` stitches) before sending for `$5` Wilcom `.DST` digitizing so factories never reject them.
+1. **4-Node Automated TobyFlow Chain (`Nano Banana Pro`, `1:1`, `No Watermark: ON` — Upgraded to `v2.5 Full-Crown Wide Scale 12.5×5.6cm & Boutique Thread-Art Edition`):**
+   - **Node 1 (Ref Photo ➔ 2D Vector v2.5):** IP-safe "same-vibe" sibling redesign preserving full panoramic horizontal span (`1.8:1`–`2.3:1` wide crown or `4:3`–`3:2` for single icons), **zero cartoonification** (no thick black clipart marker outlines, no body chopping, no melted blobs), `7–10` solid tonal thread colors arranged as crisp cel-shaded shadow/midtone/highlight planes (`>= 1.2 mm` at `12.5 cm` cap width, `14,000–22,000` stitches, pruning only pixel grain & `<0.5 mm` scratches), open negative space, anti-blob contrast, zero text/pseudo-script, off-center face safety.
+   - **Node 2 (2D Vector ➔ 3D Embroidery Cutout v2.5):** Strict 1:1 structure & `7–10` tonal color lock calibrated to a full-width `5.6 cm × 12.5 cm` `270°` cap hoop (`14K–22K` stitches, `40wt` contour-following directional tatami thread-painting fills + raised glossy 3D satin highlights `>= 1.2–1.5 mm`, zero thick black patch border) on solid `#FFFFFF` white.
+   - **Node 3 (3D Embroidery ➔ Top-1 Infinitee Hero Cap v2.5):** Balanced Mood-First routing across INFINI.Tee's 39 physical blanks (`Wash Cap`, `Regular Dark Cap`, `Two-Tone 5-Panel Seamless Cream Cap`), `72%–75%` frame fill on a low-glare **matte bead-blasted satin aluminum pedestal**, full wide-crown `270°` hoop scale (`58%–62%` crown height = `5.5–5.8 cm`, `70%–80%` crown width = `11.5–12.8 cm`, `1.0–1.2 cm` visor clearance).
+   - **Node 4 (Hero Cap ➔ 35° Macro Stitch Proof v2.5):** Etsy Slot #2 close-up proof locking full-crown `7–10` layered thread colors and boutique tatami + 3D satin relief with zero props and zero human models.
+   - **Rescue Stitch-Clean Refiner (v2.5):** 1-line prompt to clean noisy pixel grain & `<0.5 mm` scratches into `7–10` crisp `>= 1.2 mm` tonal zones at `12.5 × 5.6 cm` (`14K–22K` stitches) with **95%+ detail fidelity and zero cartoonification** before `$5` Wilcom `.DST` digitizing.
 
 2. **Etsy Policy & Listing Strategy (4-Slot Safe Formula):**
    - **Slot 1:** Node 3 Hero Cap (*As Pictured / Recommended* default color).
@@ -23,4 +23,4 @@
    - Avoid AI human models and multi-prop AI flatlays to remain 100% compliant with Etsy Creativity Standards (*Made to Order* + *Production Partner* + design tool disclosure).
 
 3. **Order Fulfillment (`.DST` Digitizing):**
-   - Use the **v2.4 Factory Tech Pack** or **Rescue Simplifier** prompt (`4–6` flat colors, `>= 1.8 mm` closed regions, `8K–12K` stitches) with `Inkscape + Ink/Stitch` or local Vietnamese Wilcom digitizers (~40k–60k VND / `$5` one-time per winning SKU) once an item gets its first Etsy sale.
+   - Use the **v2.5 Factory Tech Pack** or **Rescue Stitch-Clean Refiner** (`5.6 × 12.0–12.5 cm` `270°` wide cap frame, `7–10` tonal spot colors, `>= 1.2 mm` closed zones, `14K–22K` stitches) with `Inkscape + Ink/Stitch` or local Vietnamese Wilcom digitizers (~40k–60k VND / `$5` one-time per winning SKU) once an item gets its first Etsy sale.
