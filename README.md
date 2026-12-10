@@ -10,7 +10,7 @@ Centralized repository for E-Commerce ERP workflows, Antigravity AI Skills, GetH
 ERP-Manage-Ecom/
 ├── .agents/
 │   └── skills/
-│       ├── etsy-cap-embroidery/          # v2.5 Cap Embroidery & TobyFlow Master Skill (12.5×5.6cm, Anti-Cartoon)
+│       ├── etsy-cap-embroidery/          # v2.6 Cap Embroidery & TobyFlow Master Skill (Safe 10×5cm, Zero Bleed)
 │       │   ├── SKILL.md
 │       │   └── references/
 │       │       └── infinitee-blanks.md   # 39 INFINI.Tee Cap Blank Variants & CDN Links
@@ -23,7 +23,7 @@ ERP-Manage-Ecom/
 ├── workflows/
 │   ├── etsy-cap-embroidery/
 │   │   ├── SESSION_SUMMARY.md
-│   │   ├── tobyflow_quick_copy_v2.3.md   # 1-Line Single-Click Prompts (v2.5 Full-Crown 12.5×5.6cm + Rescue)
+│   │   ├── tobyflow_quick_copy_v2.3.md   # 1-Line Single-Click Prompts (v2.6 Safe 10×5cm Hoop + Rescue)
 │   │   ├── infinitee_cap_catalog.md      # Full Blank Specs & Matching Guide
 │   │   ├── eye_tracking_audit_report.md  # Saliency & Mobile Thumbnail CRO Report
 │   │   └── assets/
@@ -43,7 +43,7 @@ ERP-Manage-Ecom/
 
 When opening this repository as a Project/Workspace in **Google Antigravity**, all skills inside `.agents/skills/` are **automatically discovered and activated**:
 
-- `/etsy-cap-embroidery` — Load the v2.5 4-Node TobyFlow Cap Embroidery Pipeline (Full-Crown `12.5×5.6cm` `270°` Wide Frame, `7–10` tonal thread colors, zero cartoonification + Rescue Stitch-Clean Refiner), Infinitee 39-blank inventory, and Wilcom Factory Tech Pack generator.
+- `/etsy-cap-embroidery` — Load the v2.6 4-Node TobyFlow Cap Embroidery Pipeline (Safe `4×2in` / `10.0×5.0cm` Center-Front Hoop Lock, 4-side blank cotton-twill margins, `6–8` sculpted tonal thread-plates `>=1.5mm`, `10K–15K` stitches, zero cartoonification + Rescue Stitch-Clean Refiner), Infinitee 39-blank inventory, and Wilcom Factory Tech Pack generator.
 - `/etsy-eye-tracking` — Run neuro-visual Itti-Koch First-3s Gaze Fixation Heatmaps & 180px Etsy Mobile Search Grid audits on any output folder.
 - `/gethookd` — Connect to GetHookd Meta Ad-Intelligence MCP with credit-safe guardrails and mine cap-adaptable embroidery motifs (see [`SETUP_ON_NEW_MACHINE.md`](./workflows/gethookd-cap-research/SETUP_ON_NEW_MACHINE.md)).
 
