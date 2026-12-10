@@ -10,7 +10,7 @@ Centralized repository for E-Commerce ERP workflows, Antigravity AI Skills, GetH
 ERP-Manage-Ecom/
 ├── .agents/
 │   └── skills/
-│       ├── etsy-cap-embroidery/          # v2.8 Cap Embroidery & Wilcom e4.2 Master Skill (12.0×5.8cm Max)
+│       ├── etsy-cap-embroidery/          # v2.9 Cap Embroidery & Wilcom e4.2 Master Skill (12.0×5.8cm + QC Gate)
 │       │   ├── SKILL.md
 │       │   └── references/
 │       │       └── infinitee-blanks.md   # 39 INFINI.Tee Cap Blank Variants & CDN Links
@@ -23,7 +23,7 @@ ERP-Manage-Ecom/
 ├── workflows/
 │   ├── etsy-cap-embroidery/
 │   │   ├── SESSION_SUMMARY.md
-│   │   ├── tobyflow_quick_copy_v2.3.md   # 1-Line Permanent Prompts (v2.8 Factory 12.0×5.8cm + 40wt)
+│   │   ├── tobyflow_quick_copy_v2.3.md   # 1-Line Permanent Prompts (v2.9 1–2 Hero Lock + Step 5 QC Gate)
 │   │   ├── infinitee_cap_catalog.md      # Full Blank Specs & Matching Guide
 │   │   ├── eye_tracking_audit_report.md  # Saliency & Mobile Thumbnail CRO Report
 │   │   └── assets/
@@ -32,6 +32,7 @@ ERP-Manage-Ecom/
 │   └── gethookd-cap-research/
 │       ├── SETUP_ON_NEW_MACHINE.md       # Quick safe MCP setup guide on any new machine
 │       ├── mcp_config.example.json       # Redacted MCP config template (API key excluded)
+│       ├── cap_redesign_rd_dashboard.html # Interactive R&D Dashboard + 0.4mm Wilcom QC & Auto-Cropper
 │       └── cap_embroidery_brand_research.md # Curated FB Ad Brands & Winning Cap-Adaptable Ideas
 ├── .gitignore                            # Protects local mcp_config.json & API keys from Git
 └── README.md
@@ -43,7 +44,7 @@ ERP-Manage-Ecom/
 
 When opening this repository as a Project/Workspace in **Google Antigravity**, all skills inside `.agents/skills/` are **automatically discovered and activated**:
 
-- `/etsy-cap-embroidery` — Load the v2.8 Permanent 4-Node TobyFlow Cap Embroidery Pipeline calibrated to confirmed factory specs (**`Max Height 5.8cm × Max Width 12.0cm`**, Wilcom `e4.2` smooth bezier auto de-pixelate, horizontal `1–3` multi-sprite consolidation, true `40wt` thread gauge, zero-bleed 4-side cotton-twill margins, `6–8` sculpted tonal thread-plates `>=1.3–1.5mm`, `12K–16.5K` stitches, zero cartoonification + Rescue Stitch-Clean Refiner), Infinitee 39-blank inventory, and Wilcom Factory Tech Pack generator.
+- `/etsy-cap-embroidery` — Load the v2.9 Permanent 5-Step TobyFlow + Pre-Listing Wilcom `0.4mm` QC Pipeline (**`Max Height 5.8cm × Max Width 12.0cm`**, Hard `1–2` Hero Subject `2.5x–3x` Zoom Lock, `>=1.5–1.8mm` strokes vs `0.4mm` `40wt` thread, zero `<2cm` miniature full-body humans, Mandatory Step 5 QC Auditor + Dashboard `0%` White-Margin Auto-Cropper, zero-bleed 4-side cotton-twill margins, `12K–16.5K` stitches, Rescue `v2.9`, and Factory Tech Pack).
 - `/etsy-eye-tracking` — Run neuro-visual Itti-Koch First-3s Gaze Fixation Heatmaps & 180px Etsy Mobile Search Grid audits on any output folder.
 - `/gethookd` — Connect to GetHookd Meta Ad-Intelligence MCP with credit-safe guardrails and mine cap-adaptable embroidery motifs (see [`SETUP_ON_NEW_MACHINE.md`](./workflows/gethookd-cap-research/SETUP_ON_NEW_MACHINE.md)).
 
